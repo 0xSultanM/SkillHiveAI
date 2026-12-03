@@ -1,0 +1,116 @@
+// SkillHive — design tokens (SCSS mirror of tokens.json)
+// Source of truth: design-out/tokens.json → design-out/prototypes/assets/tokens.css
+// Naming convention mirrors the Tailwind v4 @theme names used in the app:
+//   --color-hive-amber-500, --color-hive-teal-700, --color-ink, --color-surface …
+
+// ── Palette ────────────────────────────────────────────────────────────────
+$honey: (
+  50: #FFFBEB, 100: #FEF3C7, 200: #FDE68A, 300: #FCD34D, 400: #FBBF24,
+  500: #F59E0B, 600: #D97706, 700: #B45309, 800: #92400E, 900: #78350F
+);
+$teal: (
+  50: #F0FDFA, 100: #CCFBF1, 300: #5EEAD4, 500: #14B8A6, 600: #0D9488,
+  700: #0F766E, 800: #115E59, 900: #134E4A
+);
+$slate: (
+  0: #FFFFFF, 50: #F8FAFC, 100: #F1F5F9, 200: #E2E8F0, 300: #CBD5E1,
+  400: #94A3B8, 500: #64748B, 600: #475569, 700: #334155, 800: #1E293B,
+  900: #0F172A, 950: #0A101C
+);
+
+// ── Semantic themes ───────────────────────────────────────────────────────
+$light: (
+  bg: #FAF9F6, bg-soft: #F4F2EC,
+  surface: #FFFFFF, surface-2: #FDFBF7, surface-3: #F7F4EC,
+  border: #E7E2D6, border-strong: #D6CFBF,
+  ink: #141A26, ink-2: #3E4A5C, muted: #5F6A7A, faint: #9AA3B0,
+  primary: #D97706, primary-strong: #B45309, primary-soft: #FEF3C7, primary-ink: #1A1204,
+  accent: #0F766E, accent-soft: #CCFBF1,
+  success: #15803D, success-soft: #DCFCE7,
+  warning: #B45309, warning-soft: #FEF3C7,
+  danger: #B91C1C, danger-soft: #FEE2E2,
+  info: #1D4ED8, info-soft: #DBEAFE,
+  ring-track: #EDE8DC
+);
+$dark: (
+  bg: #0A101C, bg-soft: #0D1524,
+  surface: #111A2C, surface-2: #162136, surface-3: #1B2942,
+  border: #22304A, border-strong: #31425F,
+  ink: #F3F6FB, ink-2: #C3CBD9, muted: #8D9AB0, faint: #64718A,
+  primary: #FBBF24, primary-strong: #FCD34D, primary-soft: #3A2A0C, primary-ink: #1A1204,
+  accent: #2DD4BF, accent-soft: #0E3B36,
+  success: #4ADE80, success-soft: #10301C,
+  warning: #FBBF24, warning-soft: #3A2A0C,
+  danger: #F87171, danger-soft: #3B1414,
+  info: #93C5FD, info-soft: #12233F,
+  ring-track: #243352
+);
+
+// ── Type ─────────────────────────────────────────────────────────────────
+$font-display: "Sora", system-ui, sans-serif;
+$font-body: "Inter", system-ui, sans-serif;
+
+$type: (
+  hero: (size: clamp(2.5rem, 5vw, 3.75rem), line: 1.06, weight: 800, family: $font-display),
+  h1: (size: clamp(2rem, 3.5vw, 2.75rem), line: 1.1, weight: 700, family: $font-display),
+  h2: (size: clamp(1.5rem, 2.4vw, 2rem), line: 1.18, weight: 700, family: $font-display),
+  h3: (size: 1.375rem, line: 1.3, weight: 600, family: $font-display),
+  h4: (size: 1.125rem, line: 1.35, weight: 600, family: $font-display),
+  lg: (size: 1.0625rem, line: 1.65, weight: 400, family: $font-body),
+  base: (size: 1rem, line: 1.6, weight: 400, family: $font-body),
+  sm: (size: .9375rem, line: 1.55, weight: 400, family: $font-body),
+  xs: (size: .8125rem, line: 1.5, weight: 500, family: $font-body),
+  caption: (size: .75rem, line: 1.45, weight: 500, family: $font-body)
+);
+
+// ── Space / Radius / Breakpoints ─────────────────────────────────────────
+$space: (0: 0, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 7: 32px,
+         8: 40px, 9: 48px, 10: 64px, 11: 80px, 12: 96px, 13: 128px);
+$radius: (xs: 6px, sm: 8px, md: 12px, lg: 16px, xl: 24px, 2xl: 32px, pill: 999px);
+$bp: (xs: 360px, sm: 640px, md: 768px, lg: 1024px, xl: 1280px, 2xl: 1440px);
+
+// ── Elevation ────────────────────────────────────────────────────────────
+$shadow-light: (
+  sm: 0 1px 2px rgba(20, 26, 38, .06),
+  md: 0 8px 24px -6px rgba(20, 26, 38, .12),
+  lg: 0 24px 60px -18px rgba(20, 26, 38, .22),
+  glow: 0 10px 40px -10px rgba(217, 119, 6, .45)
+);
+$shadow-dark: (
+  sm: 0 1px 2px rgba(0, 0, 0, .4),
+  md: 0 10px 28px -8px rgba(0, 0, 0, .5),
+  lg: 0 28px 70px -20px rgba(0, 0, 0, .65),
+  glow: 0 10px 44px -12px rgba(251, 191, 36, .35)
+);
+
+// ── Motion ───────────────────────────────────────────────────────────────
+$duration: (fast: 120ms, base: 200ms, slow: 320ms, slower: 480ms);
+$ease: (
+  standard: cubic-bezier(.2, .7, .3, 1),
+  spring: cubic-bezier(.34, 1.56, .64, 1),
+  out: cubic-bezier(0, 0, .2, 1)
+);
+
+// ── Mixins ───────────────────────────────────────────────────────────────
+@mixin theme($map) {
+  @each $name, $value in $map {
+    --#{$name}: #{$value};
+  }
+}
+@mixin card($pad: 24px, $r: 16px) {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: $r;
+  padding: $pad;
+  box-shadow: var(--shadow-sm);
+}
+@mixin focus-ring {
+  &:focus-visible {
+    outline: none;
+    box-shadow: var(--focus-ring);
+    border-color: var(--primary);
+  }
+}
+@mixin hex-clip {
+  clip-path: polygon(25% 3%, 75% 3%, 97% 50%, 75% 97%, 25% 97%, 3% 50%);
+}
